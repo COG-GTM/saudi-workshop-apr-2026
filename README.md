@@ -6,7 +6,7 @@
 |---|---|
 | **Duration** | 3-4 hours (spread out over 3 days) |
 | **Audience** | Saudi Digital Authority (SDA) engineers |
-| **Application** | [app_timesheet](https://github.com/Cognition-Partner-Workshops/app_timesheet) — React 19 + Node.js/Express + SQLite (full-stack timesheet & billing app) |
+| **Application** | [app_timesheet](https://github.com/Cognition-Partner-Workshops/timesheet-app) (now named `timesheet-app` on GitHub) — React 19 + Node.js/Express + SQLite (full-stack timesheet & billing app) |
 
 ## Workshop Narrative
 
@@ -21,7 +21,9 @@ Sign in to Cognition through the invite you received in your email.
 
 ## Repos Required
 
-[app_timesheet](https://github.com/Cognition-Partner-Workshops/app_timesheet) (already added to your Devin org)
+[app_timesheet](https://github.com/Cognition-Partner-Workshops/timesheet-app) (already added to your Devin org)
+
+The repository was renamed on GitHub from `app_timesheet` to `timesheet-app`, so it may be listed as `Cognition-Partner-Workshops/timesheet-app` when you pick a repo in Devin. The old URL redirects, and the lab prompts below still work when they say `app_timesheet`. The DeepWiki links use the old name on purpose: the wiki is indexed under `app_timesheet`.
 
 ## Lab 1 — Fix Known Bugs (45 min)
 
